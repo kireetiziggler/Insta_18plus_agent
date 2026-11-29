@@ -8290,7 +8290,7 @@
       "audioScript": "\"The Zipper\"\nHis eyes caught mine. My dress zipper slid down my back.\nHe knew what I wanted.",
       "caption": "Some secrets are only shared in a look, a touch, a whisper. That knowing gaze, the slow surrender, the unspoken promise. What happens when the world fades and only desire remains? Tell us your rawest moments anonymously. 👇\n#UnspokenDesires #Intimacy #Chemistry #Tension #ForbiddenLove #SecretAffair #Desire #PhysicalIntimacy #HighAndHorny #RawMoments",
       "scheduledFor": "2026-11-29T12:26:09.219Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-11-29T12:26:09.219Z",
       "renderedImages": [
         "/posts/reel_1795955157813/slide.png"
@@ -8454,6 +8454,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-11-29T12:26:24.698Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1795955157813/reel.mp4"
+    },
+    {
+      "timestamp": "2026-11-29T12:26:24.693Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-11-29T12:26:24.688Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1795955157813\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-11-29T12:26:24.677Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1795955157813\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-11-29T12:26:21.388Z",
       "type": "SYSTEM",
@@ -10933,26 +10953,6 @@
       "timestamp": "2026-11-25T23:12:02.885Z",
       "type": "SYSTEM",
       "message": "Triggering scheduled post workflow for category: \"Intimate Secrets\""
-    },
-    {
-      "timestamp": "2026-11-25T23:12:02.353Z",
-      "type": "RESEARCH",
-      "message": "Closed crawling browser session."
-    },
-    {
-      "timestamp": "2026-11-25T23:12:02.284Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-11-25T23:12:01.277Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-11-25T23:12:00.252Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/lonely..."
     }
   ]
 }
