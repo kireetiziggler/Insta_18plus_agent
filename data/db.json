@@ -8410,6 +8410,23 @@
       ],
       "renderedVideo": "/posts/reel_1796209463112/reel.mp4",
       "renderedAudio": "/posts/reel_1796209463112/audio.mp3"
+    },
+    {
+      "id": "reel_1796214758216",
+      "type": "reel",
+      "category": "Desire & Physical Intimacy",
+      "backgroundTheme": "sensual_vibes",
+      "titleText": "HE SLIPPED THE ROOM KEY ACROSS THE LINEN.",
+      "audioScript": "\"Room 409\"\n\nHis palms were heavy. We knew what followed.",
+      "caption": "The heavy air in the corridor clung to our skin like a promise. No words were spoken, just the sharp drag of breath and the sudden rush of heat when the deadbolt clicked shut. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #secretaffair #desire #passion",
+      "scheduledFor": "2026-12-02T12:32:42.873Z",
+      "status": "scheduled",
+      "createdAt": "2026-12-02T12:32:42.873Z",
+      "renderedImages": [
+        "/posts/reel_1796214758216/slide.png"
+      ],
+      "renderedVideo": "/posts/reel_1796214758216/reel.mp4",
+      "renderedAudio": "/posts/reel_1796214758216/audio.mp3"
     }
   ],
   "trends": [
@@ -8567,6 +8584,251 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-02T12:32:58.653Z",
+      "type": "SYSTEM",
+      "message": "Reel workflow completed successfully for post \"reel_1796214758216\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:57.457Z",
+      "type": "SYSTEM",
+      "message": "FFmpeg compositing completed. 15s music-only Reel: /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1796214758216/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-02T12:32:50.735Z",
+      "type": "SYSTEM",
+      "message": "Running FFmpeg to compose final 15-second Reel (music-only)..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:50.620Z",
+      "type": "SYSTEM",
+      "message": "Preparing music audio: trimming to 15s with fade-in/fade-out..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:50.616Z",
+      "type": "SYSTEM",
+      "message": "Reel timeline: Slide=15s | Total=15s"
+    },
+    {
+      "timestamp": "2026-12-02T12:32:50.611Z",
+      "type": "SYSTEM",
+      "message": "Background music downloaded successfully to /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1796214758216/music.mp3"
+    },
+    {
+      "timestamp": "2026-12-02T12:32:49.329Z",
+      "type": "SYSTEM",
+      "message": "Downloading background music track: https://upload.wikimedia.org/wikipedia/commons/6/69/Lo-fi_by_PetroVenus.mp3"
+    },
+    {
+      "timestamp": "2026-12-02T12:32:49.324Z",
+      "type": "SYSTEM",
+      "message": "Downloading sensual background music for post \"reel_1796214758216\"..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:49.319Z",
+      "type": "SYSTEM",
+      "message": "Closed Puppeteer browser instance for Reel"
+    },
+    {
+      "timestamp": "2026-12-02T12:32:49.252Z",
+      "type": "SYSTEM",
+      "message": "Finished rendering Reel slide for post \"reel_1796214758216\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:48.210Z",
+      "type": "SYSTEM",
+      "message": "Rendering Reel slide graphic with background..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:47.913Z",
+      "type": "SYSTEM",
+      "message": "Launching Puppeteer browser instance for Reel..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:47.908Z",
+      "type": "SYSTEM",
+      "message": "Successfully loaded 9:16 Reel background image."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:42.894Z",
+      "type": "SYSTEM",
+      "message": "Generating 9:16 Reel background from Pollinations.ai (seed: 106895715): sensual real human couple embrace silhouette"
+    },
+    {
+      "timestamp": "2026-12-02T12:32:42.889Z",
+      "type": "SYSTEM",
+      "message": "Applying daily visual theme: \"shadowy_passion\" (Day of week: 3)"
+    },
+    {
+      "timestamp": "2026-12-02T12:32:42.885Z",
+      "type": "SYSTEM",
+      "message": "Creating Reels slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1796214758216\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:42.880Z",
+      "type": "SYSTEM",
+      "message": "Rendering Reels for post \"reel_1796214758216\"..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:42.868Z",
+      "type": "GENERATOR",
+      "message": "Successfully generated AI Reel content using Gemini. Theme: \"sensual_vibes\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:38.220Z",
+      "type": "GENERATOR",
+      "message": "Generating Reel content for category: \"Desire & Physical Intimacy\"..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:38.216Z",
+      "type": "SYSTEM",
+      "message": "Running Reels generation workflow for \"reel_1796214758216\"..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:38.212Z",
+      "type": "SYSTEM",
+      "message": "No unused trends found for Reel \"Desire & Physical Intimacy\". Generating generic niche Reel."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:38.206Z",
+      "type": "SYSTEM",
+      "message": "Triggering scheduled Reel workflow for category: \"Desire & Physical Intimacy\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:38.189Z",
+      "type": "RESEARCH",
+      "message": "Closed crawling browser session."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:38.050Z",
+      "type": "RESEARCH",
+      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:37.020Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/dating_advice..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:36.010Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/lonely..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:34.979Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/breakups..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:34.973Z",
+      "type": "RESEARCH",
+      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:34.966Z",
+      "type": "RESEARCH",
+      "message": "Warning: No posts crawled for category \"Romantic Tension & Chemistry\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:33.813Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/socialskills..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:32.720Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/dating..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:32.075Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/seduction..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:32.060Z",
+      "type": "RESEARCH",
+      "message": "Crawling subreddits for category: \"Romantic Tension & Chemistry\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:32.054Z",
+      "type": "RESEARCH",
+      "message": "Warning: No posts crawled for category \"Situationships & Forbidden Love\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:31.046Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/dating..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:30.014Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/relationships..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:28.985Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/dating_advice..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:28.981Z",
+      "type": "RESEARCH",
+      "message": "Crawling subreddits for category: \"Situationships & Forbidden Love\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:28.977Z",
+      "type": "RESEARCH",
+      "message": "Warning: No posts crawled for category \"Secret Thoughts & Overthinking\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:27.978Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/dating_advice..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:27.109Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/texts..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:26.146Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/confession..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:26.114Z",
+      "type": "RESEARCH",
+      "message": "Crawling subreddits for category: \"Secret Thoughts & Overthinking\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:26.099Z",
+      "type": "RESEARCH",
+      "message": "Warning: No posts crawled for category \"Desire & Physical Intimacy\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:24.962Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/seduction..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:23.933Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/sex..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:22.799Z",
+      "type": "RESEARCH",
+      "message": "Scraping r/dating..."
+    },
+    {
+      "timestamp": "2026-12-02T12:32:22.792Z",
+      "type": "RESEARCH",
+      "message": "Crawling subreddits for category: \"Desire & Physical Intimacy\""
+    },
+    {
+      "timestamp": "2026-12-02T12:32:21.758Z",
+      "type": "RESEARCH",
+      "message": "Starting Trend Research Agent via Puppeteer..."
+    },
     {
       "timestamp": "2026-12-02T11:04:55.312Z",
       "type": "PUBLISHER",
@@ -10821,251 +11083,6 @@
       "timestamp": "2026-11-28T20:26:37.932Z",
       "type": "RESEARCH",
       "message": "Scraping r/socialskills..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:36.908Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:36.055Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/seduction..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:36.051Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Romantic Tension & Chemistry\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:36.046Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Situationships & Forbidden Love\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:35.039Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:34.015Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/relationships..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:32.992Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:32.987Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Situationships & Forbidden Love\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:32.984Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Secret Thoughts & Overthinking\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:31.955Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:31.066Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/texts..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:30.243Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/confession..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:30.114Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Secret Thoughts & Overthinking\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:30.060Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:28.974Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/seduction..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:27.899Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/sex..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:26.437Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:26.391Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:20.121Z",
-      "type": "RESEARCH",
-      "message": "Starting Trend Research Agent via Puppeteer..."
-    },
-    {
-      "timestamp": "2026-11-28T12:13:03.841Z",
-      "type": "PUBLISHER",
-      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1795867951546/reel.mp4"
-    },
-    {
-      "timestamp": "2026-11-28T12:13:03.838Z",
-      "type": "PUBLISHER",
-      "message": "Uploading Reel video to temporary public hosting for Buffer..."
-    },
-    {
-      "timestamp": "2026-11-28T12:13:03.834Z",
-      "type": "PUBLISHER",
-      "message": "Publishing post ID \"reel_1795867951546\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
-    },
-    {
-      "timestamp": "2026-11-28T12:13:03.824Z",
-      "type": "PUBLISHER",
-      "message": "Triggering publication flow for post ID \"reel_1795867951546\" (Type: reel, Simulation: false)"
-    },
-    {
-      "timestamp": "2026-11-28T12:13:00.211Z",
-      "type": "SYSTEM",
-      "message": "Reel workflow completed successfully for post \"reel_1795867951546\""
-    },
-    {
-      "timestamp": "2026-11-28T12:13:00.204Z",
-      "type": "SYSTEM",
-      "message": "FFmpeg compositing completed. 15s music-only Reel: /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1795867951546/reel.mp4"
-    },
-    {
-      "timestamp": "2026-11-28T12:12:53.279Z",
-      "type": "SYSTEM",
-      "message": "Running FFmpeg to compose final 15-second Reel (music-only)..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:53.098Z",
-      "type": "SYSTEM",
-      "message": "Preparing music audio: trimming to 15s with fade-in/fade-out..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:53.096Z",
-      "type": "SYSTEM",
-      "message": "Reel timeline: Slide=15s | Total=15s"
-    },
-    {
-      "timestamp": "2026-11-28T12:12:53.092Z",
-      "type": "SYSTEM",
-      "message": "Background music downloaded successfully to /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1795867951546/music.mp3"
-    },
-    {
-      "timestamp": "2026-11-28T12:12:52.351Z",
-      "type": "SYSTEM",
-      "message": "Downloading background music track: https://upload.wikimedia.org/wikipedia/commons/8/8a/Chill_%28ISRC_USUAN1100375%29.mp3"
-    },
-    {
-      "timestamp": "2026-11-28T12:12:52.347Z",
-      "type": "SYSTEM",
-      "message": "Downloading sensual background music for post \"reel_1795867951546\"..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:52.343Z",
-      "type": "SYSTEM",
-      "message": "Closed Puppeteer browser instance for Reel"
-    },
-    {
-      "timestamp": "2026-11-28T12:12:52.300Z",
-      "type": "SYSTEM",
-      "message": "Finished rendering Reel slide for post \"reel_1795867951546\""
-    },
-    {
-      "timestamp": "2026-11-28T12:12:51.437Z",
-      "type": "SYSTEM",
-      "message": "Rendering Reel slide graphic with background..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:51.211Z",
-      "type": "SYSTEM",
-      "message": "Launching Puppeteer browser instance for Reel..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:51.207Z",
-      "type": "SYSTEM",
-      "message": "Successfully loaded 9:16 Reel background image."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:46.538Z",
-      "type": "SYSTEM",
-      "message": "Generating 9:16 Reel background from Pollinations.ai (seed: 861629342): gentle touch embrace shadow, real human couple intimacy, low light"
-    },
-    {
-      "timestamp": "2026-11-28T12:12:46.535Z",
-      "type": "SYSTEM",
-      "message": "Applying daily visual theme: \"silk_gold\" (Day of week: 6)"
-    },
-    {
-      "timestamp": "2026-11-28T12:12:46.532Z",
-      "type": "SYSTEM",
-      "message": "Creating Reels slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1795867951546\""
-    },
-    {
-      "timestamp": "2026-11-28T12:12:46.527Z",
-      "type": "SYSTEM",
-      "message": "Rendering Reels for post \"reel_1795867951546\"..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:46.518Z",
-      "type": "GENERATOR",
-      "message": "Successfully generated AI Reel content using Gemini. Theme: \"intimate_touch\""
-    },
-    {
-      "timestamp": "2026-11-28T12:12:31.549Z",
-      "type": "GENERATOR",
-      "message": "Generating Reel content for category: \"Desire & Physical Intimacy\"..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:31.546Z",
-      "type": "SYSTEM",
-      "message": "Running Reels generation workflow for \"reel_1795867951546\"..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:31.542Z",
-      "type": "SYSTEM",
-      "message": "No unused trends found for Reel \"Desire & Physical Intimacy\". Generating generic niche Reel."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:31.537Z",
-      "type": "SYSTEM",
-      "message": "Triggering scheduled Reel workflow for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-11-28T12:12:31.370Z",
-      "type": "RESEARCH",
-      "message": "Closed crawling browser session."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:31.309Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-11-28T12:12:30.304Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-11-28T12:12:29.283Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/lonely..."
     }
   ]
 }
