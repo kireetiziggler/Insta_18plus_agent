@@ -8420,7 +8420,7 @@
       "audioScript": "\"Room 409\"\n\nHis palms were heavy. We knew what followed.",
       "caption": "The heavy air in the corridor clung to our skin like a promise. No words were spoken, just the sharp drag of breath and the sudden rush of heat when the deadbolt clicked shut. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #secretaffair #desire #passion",
       "scheduledFor": "2026-12-02T12:32:42.873Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-02T12:32:42.873Z",
       "renderedImages": [
         "/posts/reel_1796214758216/slide.png"
@@ -8584,6 +8584,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-02T12:33:03.349Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1796214758216/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-02T12:33:03.342Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-02T12:33:03.334Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1796214758216\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-02T12:33:03.318Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1796214758216\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-02T12:32:58.653Z",
       "type": "SYSTEM",
@@ -11063,26 +11083,6 @@
       "timestamp": "2026-11-28T20:26:40.076Z",
       "type": "RESEARCH",
       "message": "Scraping r/lonely..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:39.053Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/breakups..."
-    },
-    {
-      "timestamp": "2026-11-28T20:26:39.049Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:39.044Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Romantic Tension & Chemistry\""
-    },
-    {
-      "timestamp": "2026-11-28T20:26:37.932Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/socialskills..."
     }
   ]
 }
