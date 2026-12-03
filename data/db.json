@@ -8454,7 +8454,7 @@
       ],
       "caption": "Late night texts that make it impossible to sleep. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-03T15:13:26.183Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-03T15:13:26.183Z",
       "renderedImages": [
         "/posts/post_1796310806183/slide_1.png"
@@ -8616,6 +8616,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-03T15:13:34.506Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796310806183/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-03T15:13:34.503Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-03T15:13:34.499Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796310806183\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-03T15:13:34.489Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796310806183\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-03T15:13:31.383Z",
       "type": "SYSTEM",
@@ -11095,26 +11115,6 @@
       "timestamp": "2026-11-29T12:25:55.386Z",
       "type": "RESEARCH",
       "message": "Scraping r/lonely..."
-    },
-    {
-      "timestamp": "2026-11-29T12:25:54.469Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/breakups..."
-    },
-    {
-      "timestamp": "2026-11-29T12:25:54.464Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-11-29T12:25:54.458Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Romantic Tension & Chemistry\""
-    },
-    {
-      "timestamp": "2026-11-29T12:25:53.359Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/socialskills..."
     }
   ]
 }
