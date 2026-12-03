@@ -8470,7 +8470,7 @@
       ],
       "caption": "A silent touch that promises everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-03T16:43:56.845Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-03T16:43:56.845Z",
       "renderedImages": [
         "/posts/post_1796316236845/slide_1.png"
@@ -8632,6 +8632,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-03T16:44:08.656Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796316236845/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-03T16:44:08.651Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-03T16:44:08.646Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796316236845\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-03T16:44:08.635Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796316236845\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-03T16:44:04.053Z",
       "type": "SYSTEM",
@@ -11111,26 +11131,6 @@
       "timestamp": "2026-11-29T20:46:28.507Z",
       "type": "RESEARCH",
       "message": "Warning: No posts crawled for category \"Situationships & Forbidden Love\""
-    },
-    {
-      "timestamp": "2026-11-29T20:46:27.485Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-11-29T20:46:26.509Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/relationships..."
-    },
-    {
-      "timestamp": "2026-11-29T20:46:25.509Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-11-29T20:46:25.505Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Situationships & Forbidden Love\""
     }
   ]
 }
