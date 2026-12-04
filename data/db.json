@@ -8518,7 +8518,7 @@
       ],
       "caption": "A dangerous game of forbidden attraction. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-04T22:05:58.349Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-04T22:05:58.349Z",
       "renderedImages": [
         "/posts/post_1796421958349/slide_1.png"
@@ -8680,6 +8680,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-04T22:06:08.922Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796421958349/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-04T22:06:08.916Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-04T22:06:08.910Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796421958349\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-04T22:06:08.897Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796421958349\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-04T22:06:05.655Z",
       "type": "SYSTEM",
@@ -11159,26 +11179,6 @@
       "timestamp": "2026-12-01T02:51:17.911Z",
       "type": "RESEARCH",
       "message": "Crawling subreddits for category: \"Situationships & Forbidden Love\""
-    },
-    {
-      "timestamp": "2026-12-01T02:51:17.906Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Secret Thoughts & Overthinking\""
-    },
-    {
-      "timestamp": "2026-12-01T02:51:16.899Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-12-01T02:51:15.878Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/texts..."
-    },
-    {
-      "timestamp": "2026-12-01T02:51:14.747Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/confession..."
     }
   ]
 }
