@@ -8616,7 +8616,7 @@
       ],
       "caption": "Tracing memories in the dark when the distance hurts. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-06T21:59:57.321Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-06T21:59:57.321Z",
       "renderedImages": [
         "/posts/post_1796594397321/slide_1.png"
@@ -8778,6 +8778,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-06T22:00:08.160Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796594397321/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-06T22:00:08.155Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-06T22:00:08.150Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796594397321\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-06T22:00:08.139Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796594397321\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-06T22:00:05.120Z",
       "type": "SYSTEM",
@@ -11257,26 +11277,6 @@
       "timestamp": "2026-12-03T15:12:58.313Z",
       "type": "RESEARCH",
       "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-03T15:12:58.308Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Romantic Tension & Chemistry\""
-    },
-    {
-      "timestamp": "2026-12-03T15:12:57.265Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/socialskills..."
-    },
-    {
-      "timestamp": "2026-12-03T15:12:56.233Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-12-03T15:12:55.631Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/seduction..."
     }
   ]
 }
