@@ -8582,7 +8582,7 @@
       "audioScript": "\"Stolen Heat\"\n\nHis weight pressed me hard against the cold glass. Pure heat.",
       "caption": "When the party is roaring just on the other side of the wall, but all you can hear is the sound of heavy breathing and skin sliding against friction. Total surrender to the urge. Drop a '🔥' if you love the thrill of almost getting caught.\n\n#intimacy #chemistry #tension #forbiddenlove #unspokendesires #secretaffair #desire #passion #nightvibes #sensual",
       "scheduledFor": "2026-12-06T12:27:01.366Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-06T12:27:01.366Z",
       "renderedImages": [
         "/posts/reel_1796560020033/slide.png"
@@ -8746,6 +8746,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-06T12:27:31.189Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1796560020033/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-06T12:27:31.184Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-06T12:27:31.179Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1796560020033\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-06T12:27:31.166Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1796560020033\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-06T12:27:27.174Z",
       "type": "SYSTEM",
@@ -11225,26 +11245,6 @@
       "timestamp": "2026-12-02T12:32:38.216Z",
       "type": "SYSTEM",
       "message": "Running Reels generation workflow for \"reel_1796214758216\"..."
-    },
-    {
-      "timestamp": "2026-12-02T12:32:38.212Z",
-      "type": "SYSTEM",
-      "message": "No unused trends found for Reel \"Desire & Physical Intimacy\". Generating generic niche Reel."
-    },
-    {
-      "timestamp": "2026-12-02T12:32:38.206Z",
-      "type": "SYSTEM",
-      "message": "Triggering scheduled Reel workflow for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-02T12:32:38.189Z",
-      "type": "RESEARCH",
-      "message": "Closed crawling browser session."
-    },
-    {
-      "timestamp": "2026-12-02T12:32:38.050Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
     }
   ]
 }
