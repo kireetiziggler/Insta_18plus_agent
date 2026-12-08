@@ -8696,7 +8696,7 @@
       ],
       "caption": "The beautiful torture of being his favorite secret. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-08T23:42:11.349Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-08T23:42:11.350Z",
       "renderedImages": [
         "/posts/post_1796773331349/slide_1.png"
@@ -8858,6 +8858,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-08T23:42:22.796Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796773331349/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-08T23:42:22.790Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-08T23:42:22.784Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796773331349\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-08T23:42:22.770Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796773331349\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-08T23:42:19.084Z",
       "type": "SYSTEM",
@@ -11337,26 +11357,6 @@
       "timestamp": "2026-12-05T12:29:37.576Z",
       "type": "RESEARCH",
       "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-05T12:29:36.569Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-12-05T12:29:35.549Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/lonely..."
-    },
-    {
-      "timestamp": "2026-12-05T12:29:34.577Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/breakups..."
-    },
-    {
-      "timestamp": "2026-12-05T12:29:34.571Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
     }
   ]
 }
