@@ -8680,7 +8680,7 @@
       ],
       "caption": "A silent touch that promises everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-08T14:49:27.741Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-08T14:49:27.741Z",
       "renderedImages": [
         "/posts/post_1796741367741/slide_1.png"
@@ -8842,6 +8842,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-08T14:49:52.283Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796741367741/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-08T14:49:52.277Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-08T14:49:52.270Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796741367741\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-08T14:49:52.254Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796741367741\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-08T14:49:48.839Z",
       "type": "SYSTEM",
@@ -11321,26 +11341,6 @@
       "timestamp": "2026-12-04T22:05:42.372Z",
       "type": "RESEARCH",
       "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-04T22:05:41.362Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-12-04T22:05:40.340Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/lonely..."
-    },
-    {
-      "timestamp": "2026-12-04T22:05:39.432Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/breakups..."
-    },
-    {
-      "timestamp": "2026-12-04T22:05:39.426Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
     }
   ]
 }
