@@ -8760,7 +8760,7 @@
       ],
       "caption": "A sudden whisper that changes everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-10T05:08:42.275Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-10T05:08:42.275Z",
       "renderedImages": [
         "/posts/post_1796879322275/slide_1.png"
@@ -8922,6 +8922,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-10T05:08:57.571Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796879322275/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-10T05:08:57.565Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-10T05:08:57.559Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796879322275\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-10T05:08:57.545Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796879322275\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-10T05:08:53.947Z",
       "type": "SYSTEM",
@@ -11401,26 +11421,6 @@
       "timestamp": "2026-12-06T12:27:31.189Z",
       "type": "PUBLISHER",
       "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1796560020033/reel.mp4"
-    },
-    {
-      "timestamp": "2026-12-06T12:27:31.184Z",
-      "type": "PUBLISHER",
-      "message": "Uploading Reel video to temporary public hosting for Buffer..."
-    },
-    {
-      "timestamp": "2026-12-06T12:27:31.179Z",
-      "type": "PUBLISHER",
-      "message": "Publishing post ID \"reel_1796560020033\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
-    },
-    {
-      "timestamp": "2026-12-06T12:27:31.166Z",
-      "type": "PUBLISHER",
-      "message": "Triggering publication flow for post ID \"reel_1796560020033\" (Type: reel, Simulation: false)"
-    },
-    {
-      "timestamp": "2026-12-06T12:27:27.174Z",
-      "type": "SYSTEM",
-      "message": "Reel workflow completed successfully for post \"reel_1796560020033\""
     }
   ]
 }
