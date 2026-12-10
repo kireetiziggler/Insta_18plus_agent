@@ -8744,7 +8744,7 @@
       ],
       "caption": "When the locked door is the only thing keeping the heat inside. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-10T03:27:23.530Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-10T03:27:23.530Z",
       "renderedImages": [
         "/posts/post_1796873243530/slide_1.png"
@@ -8906,6 +8906,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-10T03:27:33.034Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796873243530/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-10T03:27:33.029Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-10T03:27:33.023Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796873243530\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-10T03:27:33.011Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796873243530\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-10T03:27:29.696Z",
       "type": "SYSTEM",
@@ -11385,26 +11405,6 @@
       "timestamp": "2026-12-06T12:26:50.976Z",
       "type": "RESEARCH",
       "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-12-06T12:26:50.957Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Situationships & Forbidden Love\""
-    },
-    {
-      "timestamp": "2026-12-06T12:26:50.940Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Secret Thoughts & Overthinking\""
-    },
-    {
-      "timestamp": "2026-12-06T12:26:49.870Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-12-06T12:26:49.155Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/texts..."
     }
   ]
 }
