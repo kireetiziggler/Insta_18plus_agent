@@ -8824,7 +8824,7 @@
       ],
       "caption": "Pressed against the cold glass with nowhere left to hide. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-11T19:59:59.325Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-11T19:59:59.325Z",
       "renderedImages": [
         "/posts/post_1797019199325/slide_1.png"
@@ -8986,6 +8986,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-11T20:00:23.427Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797019199325/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-11T20:00:23.422Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-11T20:00:23.417Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797019199325\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-11T20:00:23.405Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797019199325\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-11T20:00:19.296Z",
       "type": "SYSTEM",
@@ -11465,26 +11485,6 @@
       "timestamp": "2026-12-08T03:41:17.937Z",
       "type": "RESEARCH",
       "message": "Scraping r/sex..."
-    },
-    {
-      "timestamp": "2026-12-08T03:41:16.695Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-12-08T03:41:16.689Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-08T03:41:06.120Z",
-      "type": "RESEARCH",
-      "message": "Starting Trend Research Agent via Puppeteer..."
-    },
-    {
-      "timestamp": "2026-12-08T02:26:17.399Z",
-      "type": "PUBLISHER",
-      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796696765985/slide_1.png"
     }
   ]
 }
