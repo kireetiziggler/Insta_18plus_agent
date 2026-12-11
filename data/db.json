@@ -8808,7 +8808,7 @@
       ],
       "caption": "The beautiful torture of being his favorite secret. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-11T07:13:01.575Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-11T07:13:01.575Z",
       "renderedImages": [
         "/posts/post_1796973181575/slide_1.png"
@@ -8970,6 +8970,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-11T07:13:11.084Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796973181575/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-11T07:13:11.077Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-11T07:13:11.071Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1796973181575\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-11T07:13:11.057Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1796973181575\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-11T07:13:07.861Z",
       "type": "SYSTEM",
@@ -11449,26 +11469,6 @@
       "timestamp": "2026-12-07T14:03:04.958Z",
       "type": "PUBLISHER",
       "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796652174887/slide_1.png"
-    },
-    {
-      "timestamp": "2026-12-07T14:03:04.951Z",
-      "type": "PUBLISHER",
-      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
-    },
-    {
-      "timestamp": "2026-12-07T14:03:04.945Z",
-      "type": "PUBLISHER",
-      "message": "Publishing post ID \"post_1796652174887\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
-    },
-    {
-      "timestamp": "2026-12-07T14:03:04.930Z",
-      "type": "PUBLISHER",
-      "message": "Triggering publication flow for post ID \"post_1796652174887\" (Type: carousel, Simulation: false)"
-    },
-    {
-      "timestamp": "2026-12-07T14:03:01.775Z",
-      "type": "SYSTEM",
-      "message": "Closed Puppeteer browser instance"
     }
   ]
 }
