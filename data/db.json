@@ -8840,7 +8840,7 @@
       ],
       "caption": "A sudden whisper that changes everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-12T06:00:38.966Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-12T06:00:38.966Z",
       "renderedImages": [
         "/posts/post_1797055238966/slide_1.png"
@@ -9002,6 +9002,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-12T06:00:48.388Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797055238966/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-12T06:00:48.384Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-12T06:00:48.380Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797055238966\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-12T06:00:48.370Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797055238966\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-12T06:00:45.319Z",
       "type": "SYSTEM",
@@ -11481,26 +11501,6 @@
       "timestamp": "2026-12-08T14:49:01.043Z",
       "type": "RESEARCH",
       "message": "Scraping r/sex..."
-    },
-    {
-      "timestamp": "2026-12-08T14:48:59.935Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-12-08T14:48:59.927Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-08T14:48:58.761Z",
-      "type": "RESEARCH",
-      "message": "Starting Trend Research Agent via Puppeteer..."
-    },
-    {
-      "timestamp": "2026-12-08T03:41:56.805Z",
-      "type": "PUBLISHER",
-      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1796701306876/slide_1.png"
     }
   ]
 }
