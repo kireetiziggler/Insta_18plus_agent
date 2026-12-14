@@ -8936,7 +8936,7 @@
       ],
       "caption": "When the lights go out and the rules disappear entirely. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-14T03:54:59.498Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-14T03:54:59.498Z",
       "renderedImages": [
         "/posts/post_1797220499498/slide_1.png"
@@ -9098,6 +9098,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-14T03:55:08.552Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797220499498/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-14T03:55:08.546Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-14T03:55:08.539Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797220499498\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-14T03:55:08.523Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797220499498\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-14T03:55:05.297Z",
       "type": "SYSTEM",
@@ -11577,26 +11597,6 @@
       "timestamp": "2026-12-10T18:47:32.803Z",
       "type": "RESEARCH",
       "message": "Scraping r/confession..."
-    },
-    {
-      "timestamp": "2026-12-10T18:47:32.799Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Secret Thoughts & Overthinking\""
-    },
-    {
-      "timestamp": "2026-12-10T18:47:32.795Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-10T18:47:31.774Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/seduction..."
-    },
-    {
-      "timestamp": "2026-12-10T18:47:30.760Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/sex..."
     }
   ]
 }
