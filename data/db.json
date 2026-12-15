@@ -9018,7 +9018,7 @@
       ],
       "caption": "A single touch in the dark changes everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-15T23:42:27.231Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-15T23:42:27.231Z",
       "renderedImages": [
         "/posts/post_1797378147231/slide_1.png"
@@ -9180,6 +9180,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-15T23:42:37.788Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797378147231/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-15T23:42:37.785Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-15T23:42:37.781Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797378147231\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-15T23:42:37.769Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797378147231\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-15T23:42:34.460Z",
       "type": "SYSTEM",
@@ -11659,26 +11679,6 @@
       "timestamp": "2026-12-12T07:08:54.640Z",
       "type": "RESEARCH",
       "message": "Scraping r/lonely..."
-    },
-    {
-      "timestamp": "2026-12-12T07:08:53.690Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/breakups..."
-    },
-    {
-      "timestamp": "2026-12-12T07:08:53.686Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-12T07:08:53.680Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Romantic Tension & Chemistry\""
-    },
-    {
-      "timestamp": "2026-12-12T07:08:52.612Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/socialskills..."
     }
   ]
 }
