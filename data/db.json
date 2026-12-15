@@ -8983,7 +8983,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-15T10:14:03.852Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-15T10:14:03.852Z",
       "renderedImages": [
         "/posts/reel_1797329634014/slide.png"
@@ -9147,6 +9147,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-15T10:14:19.900Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1797329634014/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-15T10:14:19.895Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-15T10:14:19.889Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1797329634014\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-15T10:14:19.877Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1797329634014\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-15T10:14:16.254Z",
       "type": "SYSTEM",
@@ -11626,26 +11646,6 @@
       "timestamp": "2026-12-11T19:59:53.986Z",
       "type": "RESEARCH",
       "message": "Scraping r/socialskills..."
-    },
-    {
-      "timestamp": "2026-12-11T19:59:52.963Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-12-11T19:59:52.358Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/seduction..."
-    },
-    {
-      "timestamp": "2026-12-11T19:59:52.344Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Romantic Tension & Chemistry\""
-    },
-    {
-      "timestamp": "2026-12-11T19:59:52.338Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Situationships & Forbidden Love\""
     }
   ]
 }
