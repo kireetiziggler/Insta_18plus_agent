@@ -9147,7 +9147,7 @@
       ],
       "caption": "Late night texts that make it impossible to sleep. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-17T19:11:05.724Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-17T19:11:05.724Z",
       "renderedImages": [
         "/posts/post_1797534665724/slide_1.png"
@@ -9309,6 +9309,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-17T19:11:14.994Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797534665724/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-17T19:11:14.988Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-17T19:11:14.983Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797534665724\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-17T19:11:14.966Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797534665724\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-17T19:11:11.611Z",
       "type": "SYSTEM",
@@ -11788,26 +11808,6 @@
       "timestamp": "2026-12-15T10:13:54.009Z",
       "type": "SYSTEM",
       "message": "No unused trends found for Reel \"Desire & Physical Intimacy\". Generating generic niche Reel."
-    },
-    {
-      "timestamp": "2026-12-15T10:13:54.003Z",
-      "type": "SYSTEM",
-      "message": "Triggering scheduled Reel workflow for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-15T10:13:53.987Z",
-      "type": "RESEARCH",
-      "message": "Closed crawling browser session."
-    },
-    {
-      "timestamp": "2026-12-15T10:13:53.830Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-15T10:13:52.823Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
     }
   ]
 }
