@@ -9113,7 +9113,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-17T10:23:28.990Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-17T10:23:28.990Z",
       "renderedImages": [
         "/posts/reel_1797502998694/slide.png"
@@ -9277,6 +9277,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-17T10:23:46.327Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1797502998694/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-17T10:23:46.321Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-17T10:23:46.315Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1797502998694\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-17T10:23:46.298Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1797502998694\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-17T10:23:42.848Z",
       "type": "SYSTEM",
@@ -11756,26 +11776,6 @@
       "timestamp": "2026-12-14T05:10:50.654Z",
       "type": "SYSTEM",
       "message": "Rendering slide graphics for post \"post_1797225050649\"..."
-    },
-    {
-      "timestamp": "2026-12-14T05:10:50.644Z",
-      "type": "GENERATOR",
-      "message": "Successfully generated AI content using Gemini. Theme: \"shadowy_lounge\""
-    },
-    {
-      "timestamp": "2026-12-14T05:10:46.805Z",
-      "type": "GENERATOR",
-      "message": "Generating content for category: \"Anonymous Confessions\"..."
-    },
-    {
-      "timestamp": "2026-12-14T05:10:46.800Z",
-      "type": "SYSTEM",
-      "message": "No unused trends found for \"Anonymous Confessions\". Generating generic niche post."
-    },
-    {
-      "timestamp": "2026-12-14T05:10:46.794Z",
-      "type": "SYSTEM",
-      "message": "Triggering scheduled post workflow for category: \"Anonymous Confessions\""
     }
   ]
 }
