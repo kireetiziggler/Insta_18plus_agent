@@ -9180,7 +9180,7 @@
       ],
       "caption": "A silent touch that promises everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-18T17:48:21.224Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-18T17:48:21.224Z",
       "renderedImages": [
         "/posts/post_1797616101224/slide_1.png"
@@ -9342,6 +9342,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-18T17:48:45.268Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797616101224/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-18T17:48:45.262Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-18T17:48:45.256Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797616101224\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-18T17:48:45.241Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797616101224\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-18T17:48:41.190Z",
       "type": "SYSTEM",
@@ -11821,26 +11841,6 @@
       "timestamp": "2026-12-15T23:42:11.032Z",
       "type": "RESEARCH",
       "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-12-15T23:42:10.026Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/lonely..."
-    },
-    {
-      "timestamp": "2026-12-15T23:42:09.002Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/breakups..."
-    },
-    {
-      "timestamp": "2026-12-15T23:42:08.998Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-15T23:42:08.993Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Romantic Tension & Chemistry\""
     }
   ]
 }
