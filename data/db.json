@@ -9162,7 +9162,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-18T09:59:10.344Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-18T09:59:10.344Z",
       "renderedImages": [
         "/posts/reel_1797587938785/slide.png"
@@ -9326,6 +9326,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-18T09:59:30.135Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1797587938785/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-18T09:59:30.129Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-18T09:59:30.123Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1797587938785\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-18T09:59:30.108Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1797587938785\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-18T09:59:26.509Z",
       "type": "SYSTEM",
@@ -11805,26 +11825,6 @@
       "timestamp": "2026-12-15T11:34:40.465Z",
       "type": "SYSTEM",
       "message": "No unused trends found for Reel \"Desire & Physical Intimacy\". Generating generic niche Reel."
-    },
-    {
-      "timestamp": "2026-12-15T11:34:40.461Z",
-      "type": "SYSTEM",
-      "message": "Triggering scheduled Reel workflow for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-15T11:34:40.448Z",
-      "type": "RESEARCH",
-      "message": "Closed crawling browser session."
-    },
-    {
-      "timestamp": "2026-12-15T11:34:40.291Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-15T11:34:39.285Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
     }
   ]
 }
