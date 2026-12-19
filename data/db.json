@@ -9211,7 +9211,7 @@
       "audioScript": "\"The Blindfold\"\n\nHe tied the silk tight and whispered I was his.",
       "caption": "The moment control slips away and pure instinct takes over in the dark. \n\nSave this for tonight.\n\n#intimacy #chemistry #tension #forbiddenlove #unspokendesires #sensualvibes #nightthoughts #desire",
       "scheduledFor": "2026-12-19T09:34:50.437Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-19T09:34:50.437Z",
       "renderedImages": [
         "/posts/reel_1797672889331/slide.png"
@@ -9375,6 +9375,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-19T09:35:10.208Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1797672889331/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-19T09:35:10.202Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-19T09:35:10.191Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1797672889331\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-19T09:35:10.176Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1797672889331\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-19T09:35:05.859Z",
       "type": "SYSTEM",
@@ -11854,26 +11874,6 @@
       "timestamp": "2026-12-16T07:04:57.269Z",
       "type": "SYSTEM",
       "message": "No unused trends found for \"Anonymous Confessions\". Generating generic niche post."
-    },
-    {
-      "timestamp": "2026-12-16T07:04:57.264Z",
-      "type": "SYSTEM",
-      "message": "Triggering scheduled post workflow for category: \"Anonymous Confessions\""
-    },
-    {
-      "timestamp": "2026-12-16T07:04:57.249Z",
-      "type": "RESEARCH",
-      "message": "Closed crawling browser session."
-    },
-    {
-      "timestamp": "2026-12-16T07:04:57.166Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-16T07:04:56.146Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
     }
   ]
 }
