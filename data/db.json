@@ -9245,7 +9245,7 @@
       ],
       "caption": "A silent touch that promises everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-19T18:39:52.181Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-19T18:39:52.181Z",
       "renderedImages": [
         "/posts/post_1797705592181/slide_1.png"
@@ -9407,6 +9407,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-19T18:40:13.449Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797705592181/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-19T18:40:13.445Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-19T18:40:13.441Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797705592181\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-19T18:40:13.431Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797705592181\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-19T18:40:09.953Z",
       "type": "SYSTEM",
@@ -11886,26 +11906,6 @@
       "timestamp": "2026-12-16T21:19:00.127Z",
       "type": "SYSTEM",
       "message": "Creating slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1797455940119\""
-    },
-    {
-      "timestamp": "2026-12-16T21:19:00.123Z",
-      "type": "SYSTEM",
-      "message": "Rendering slide graphics for post \"post_1797455940119\"..."
-    },
-    {
-      "timestamp": "2026-12-16T21:19:00.115Z",
-      "type": "GENERATOR",
-      "message": "Successfully generated AI content using Gemini. Theme: \"candlelight_secrets\""
-    },
-    {
-      "timestamp": "2026-12-16T21:18:56.200Z",
-      "type": "GENERATOR",
-      "message": "Generating content for category: \"Intimate Secrets\"..."
-    },
-    {
-      "timestamp": "2026-12-16T21:18:56.196Z",
-      "type": "SYSTEM",
-      "message": "No unused trends found for \"Intimate Secrets\". Generating generic niche post."
     }
   ]
 }
