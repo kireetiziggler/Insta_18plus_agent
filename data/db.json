@@ -9294,7 +9294,7 @@
       ],
       "caption": "A dangerous game of forbidden attraction. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-20T18:41:28.411Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-20T18:41:28.411Z",
       "renderedImages": [
         "/posts/post_1797792088411/slide_1.png"
@@ -9456,6 +9456,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-20T18:41:37.506Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797792088411/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-20T18:41:37.498Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-20T18:41:37.490Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797792088411\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-20T18:41:37.465Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797792088411\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-20T18:41:34.729Z",
       "type": "SYSTEM",
@@ -11935,26 +11955,6 @@
       "timestamp": "2026-12-17T18:00:53.549Z",
       "type": "SYSTEM",
       "message": "Successfully downloaded generated background image to /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1797530443113/background.png"
-    },
-    {
-      "timestamp": "2026-12-17T18:00:43.473Z",
-      "type": "SYSTEM",
-      "message": "Waiting 3s for image generation to complete (attempt 1/5)..."
-    },
-    {
-      "timestamp": "2026-12-17T18:00:43.130Z",
-      "type": "SYSTEM",
-      "message": "Downloading from Pollinations: https://image.pollinations.ai/prompt/person%20looking%20phone%20bed%20silk%20sheets%20night%20bedroom%20glow%20dark%2C%20DSLR%20photography%2C%20real%20human%20girl%20and%20boy%2C%20highly%20visible%2C%20cinematic%20lighting%2C%20dark%20atmosphere%2C%20moody%20shadows%2C%20low%20light%2C%20photorealistic%2C%208k%20resolution%2C%20premium%20aesthetics%2C%20intimate%2C%20real%20skin%20textures%2C%20detailed%20faces%2C%20no%20text%2C%20no%20watermark?width=1080&height=1080&nologo=true&seed=478159636&model=flux"
-    },
-    {
-      "timestamp": "2026-12-17T18:00:43.127Z",
-      "type": "SYSTEM",
-      "message": "Generating unique AI background image using Pollinations.ai. Prompt: \"person looking phone bed silk sheets night bedroom glow dark\" (Seed: 478159636)"
-    },
-    {
-      "timestamp": "2026-12-17T18:00:43.123Z",
-      "type": "SYSTEM",
-      "message": "Applying daily visual theme: \"obsidian_black\" (Day of week: 4)"
     }
   ]
 }
