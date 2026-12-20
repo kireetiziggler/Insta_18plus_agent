@@ -9278,7 +9278,7 @@
       ],
       "caption": "A silent touch that promises everything. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-20T17:28:06.227Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-20T17:28:06.227Z",
       "renderedImages": [
         "/posts/post_1797787686227/slide_1.png"
@@ -9440,6 +9440,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-20T17:28:16.230Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797787686227/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-20T17:28:16.224Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-20T17:28:16.219Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797787686227\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-20T17:28:16.206Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797787686227\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-20T17:28:12.496Z",
       "type": "SYSTEM",
@@ -11919,26 +11939,6 @@
       "timestamp": "2026-12-17T10:23:34.645Z",
       "type": "SYSTEM",
       "message": "Preparing music audio: trimming to 15s with fade-in/fade-out..."
-    },
-    {
-      "timestamp": "2026-12-17T10:23:34.640Z",
-      "type": "SYSTEM",
-      "message": "Reel timeline: Slide=15s | Total=15s"
-    },
-    {
-      "timestamp": "2026-12-17T10:23:34.635Z",
-      "type": "SYSTEM",
-      "message": "Background music downloaded successfully to /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1797502998694/music.mp3"
-    },
-    {
-      "timestamp": "2026-12-17T10:23:34.486Z",
-      "type": "SYSTEM",
-      "message": "Downloading background music track: https://upload.wikimedia.org/wikipedia/commons/5/57/Lofi_by_Caden_Currie.mp3"
-    },
-    {
-      "timestamp": "2026-12-17T10:23:34.480Z",
-      "type": "SYSTEM",
-      "message": "Downloading sensual background music for post \"reel_1797502998694\"..."
     }
   ]
 }
