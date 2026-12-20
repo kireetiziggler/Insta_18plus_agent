@@ -9260,7 +9260,7 @@
       "audioScript": "\"The Booth\"\n\nHe slid his thigh against mine under the leather booth.",
       "caption": "The heavy air in the room shifted the second his hand found my knee under the table, dragging me deeper into a game we both knew we shouldn't be playing. Save this for the late hours when the craving gets too loud. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #secretaffair #desire #private",
       "scheduledFor": "2026-12-20T09:42:13.974Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-20T09:42:13.974Z",
       "renderedImages": [
         "/posts/reel_1797759702895/slide.png"
@@ -9424,6 +9424,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-20T09:42:44.188Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1797759702895/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-20T09:42:44.181Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-20T09:42:44.175Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1797759702895\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-20T09:42:44.160Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1797759702895\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-20T09:42:40.244Z",
       "type": "SYSTEM",
@@ -11903,26 +11923,6 @@
       "timestamp": "2026-12-17T10:23:02.390Z",
       "type": "RESEARCH",
       "message": "Starting Trend Research Agent via Puppeteer..."
-    },
-    {
-      "timestamp": "2026-12-16T22:16:24.943Z",
-      "type": "PUBLISHER",
-      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797459374957/slide_1.png"
-    },
-    {
-      "timestamp": "2026-12-16T22:16:24.937Z",
-      "type": "PUBLISHER",
-      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
-    },
-    {
-      "timestamp": "2026-12-16T22:16:24.930Z",
-      "type": "PUBLISHER",
-      "message": "Publishing post ID \"post_1797459374957\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
-    },
-    {
-      "timestamp": "2026-12-16T22:16:24.916Z",
-      "type": "PUBLISHER",
-      "message": "Triggering publication flow for post ID \"post_1797459374957\" (Type: carousel, Simulation: false)"
     }
   ]
 }
