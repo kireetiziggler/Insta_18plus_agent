@@ -9343,7 +9343,7 @@
       ],
       "caption": "A dangerous game of forbidden attraction. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-21T22:10:37.518Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-21T22:10:37.519Z",
       "renderedImages": [
         "/posts/post_1797891037518/slide_1.png"
@@ -9505,6 +9505,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-21T22:10:48.739Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797891037518/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-21T22:10:48.732Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-21T22:10:48.726Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797891037518\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-21T22:10:48.711Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797891037518\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-21T22:10:45.451Z",
       "type": "SYSTEM",
@@ -11984,26 +12004,6 @@
       "timestamp": "2026-12-18T17:48:39.571Z",
       "type": "SYSTEM",
       "message": "Launching Puppeteer browser instance..."
-    },
-    {
-      "timestamp": "2026-12-18T17:48:36.561Z",
-      "type": "SYSTEM",
-      "message": "Waiting 3s for image generation to complete (attempt 5/5)..."
-    },
-    {
-      "timestamp": "2026-12-18T17:48:33.336Z",
-      "type": "SYSTEM",
-      "message": "Waiting 3s for image generation to complete (attempt 4/5)..."
-    },
-    {
-      "timestamp": "2026-12-18T17:48:30.100Z",
-      "type": "SYSTEM",
-      "message": "Waiting 3s for image generation to complete (attempt 3/5)..."
-    },
-    {
-      "timestamp": "2026-12-18T17:48:26.870Z",
-      "type": "SYSTEM",
-      "message": "Waiting 3s for image generation to complete (attempt 2/5)..."
     }
   ]
 }
