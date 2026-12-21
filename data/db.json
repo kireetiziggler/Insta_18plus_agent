@@ -9309,7 +9309,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-21T11:05:25.737Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-21T11:05:25.737Z",
       "renderedImages": [
         "/posts/reel_1797851109645/slide.png"
@@ -9473,6 +9473,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-21T11:05:52.203Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1797851109645/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-21T11:05:52.199Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-21T11:05:52.195Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1797851109645\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-21T11:05:52.185Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1797851109645\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-21T11:05:48.730Z",
       "type": "SYSTEM",
@@ -11952,26 +11972,6 @@
       "timestamp": "2026-12-18T09:58:45.911Z",
       "type": "RESEARCH",
       "message": "Scraping r/seduction..."
-    },
-    {
-      "timestamp": "2026-12-18T09:58:44.893Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/sex..."
-    },
-    {
-      "timestamp": "2026-12-18T09:58:43.756Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-12-18T09:58:43.749Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-18T09:58:39.716Z",
-      "type": "RESEARCH",
-      "message": "Starting Trend Research Agent via Puppeteer..."
     }
   ]
 }
