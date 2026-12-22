@@ -9376,7 +9376,7 @@
       ],
       "caption": "Tracing memories in the dark when the distance hurts. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-22T19:33:18.939Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-22T19:33:18.939Z",
       "renderedImages": [
         "/posts/post_1797967998939/slide_1.png"
@@ -9538,6 +9538,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-22T19:33:40.598Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1797967998939/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-22T19:33:40.594Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-22T19:33:40.590Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1797967998939\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-22T19:33:40.580Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1797967998939\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-22T19:33:36.790Z",
       "type": "SYSTEM",
@@ -12017,26 +12037,6 @@
       "timestamp": "2026-12-19T09:35:10.176Z",
       "type": "PUBLISHER",
       "message": "Triggering publication flow for post ID \"reel_1797672889331\" (Type: reel, Simulation: false)"
-    },
-    {
-      "timestamp": "2026-12-19T09:35:05.859Z",
-      "type": "SYSTEM",
-      "message": "Reel workflow completed successfully for post \"reel_1797672889331\""
-    },
-    {
-      "timestamp": "2026-12-19T09:35:05.848Z",
-      "type": "SYSTEM",
-      "message": "FFmpeg compositing completed. 15s music-only Reel: /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1797672889331/reel.mp4"
-    },
-    {
-      "timestamp": "2026-12-19T09:34:57.667Z",
-      "type": "SYSTEM",
-      "message": "Running FFmpeg to compose final 15-second Reel (music-only)..."
-    },
-    {
-      "timestamp": "2026-12-19T09:34:57.436Z",
-      "type": "SYSTEM",
-      "message": "Preparing music audio: trimming to 15s with fade-in/fade-out..."
     }
   ]
 }
