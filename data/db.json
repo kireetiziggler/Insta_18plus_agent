@@ -9407,7 +9407,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-23T10:43:54.093Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-23T10:43:54.093Z",
       "renderedImages": [
         "/posts/reel_1798022623885/slide.png"
@@ -9571,6 +9571,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-23T10:44:10.517Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1798022623885/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-23T10:44:10.512Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-23T10:44:10.507Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1798022623885\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-23T10:44:10.496Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1798022623885\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-23T10:44:06.188Z",
       "type": "SYSTEM",
@@ -12050,26 +12070,6 @@
       "timestamp": "2026-12-19T18:40:13.431Z",
       "type": "PUBLISHER",
       "message": "Triggering publication flow for post ID \"post_1797705592181\" (Type: carousel, Simulation: false)"
-    },
-    {
-      "timestamp": "2026-12-19T18:40:09.953Z",
-      "type": "SYSTEM",
-      "message": "Closed Puppeteer browser instance"
-    },
-    {
-      "timestamp": "2026-12-19T18:40:09.906Z",
-      "type": "SYSTEM",
-      "message": "Finished rendering 1 slides for post \"post_1797705592181\""
-    },
-    {
-      "timestamp": "2026-12-19T18:40:09.011Z",
-      "type": "SYSTEM",
-      "message": "Rendering slide 1/1..."
-    },
-    {
-      "timestamp": "2026-12-19T18:40:08.817Z",
-      "type": "SYSTEM",
-      "message": "Launching Puppeteer browser instance..."
     }
   ]
 }
