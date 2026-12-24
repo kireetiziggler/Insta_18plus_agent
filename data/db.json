@@ -9456,7 +9456,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-24T10:50:42.403Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-24T10:50:42.403Z",
       "renderedImages": [
         "/posts/reel_1798109431775/slide.png"
@@ -9620,6 +9620,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-24T10:50:58.366Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1798109431775/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-24T10:50:58.359Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-24T10:50:58.356Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1798109431775\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-24T10:50:58.344Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1798109431775\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-24T10:50:53.769Z",
       "type": "SYSTEM",
@@ -12099,26 +12119,6 @@
       "timestamp": "2026-12-20T18:41:34.729Z",
       "type": "SYSTEM",
       "message": "Closed Puppeteer browser instance"
-    },
-    {
-      "timestamp": "2026-12-20T18:41:34.669Z",
-      "type": "SYSTEM",
-      "message": "Finished rendering 1 slides for post \"post_1797792088411\""
-    },
-    {
-      "timestamp": "2026-12-20T18:41:33.841Z",
-      "type": "SYSTEM",
-      "message": "Rendering slide 1/1..."
-    },
-    {
-      "timestamp": "2026-12-20T18:41:33.571Z",
-      "type": "SYSTEM",
-      "message": "Launching Puppeteer browser instance..."
-    },
-    {
-      "timestamp": "2026-12-20T18:41:33.567Z",
-      "type": "SYSTEM",
-      "message": "Successfully downloaded generated background image to /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1797792088411/background.png"
     }
   ]
 }
