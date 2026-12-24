@@ -9490,7 +9490,7 @@
       ],
       "caption": "Tracing memories in the dark when the distance hurts. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-24T20:05:08.361Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-24T20:05:08.361Z",
       "renderedImages": [
         "/posts/post_1798142708361/slide_1.png"
@@ -9652,6 +9652,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-24T20:05:15.212Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798142708361/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-24T20:05:15.206Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-24T20:05:15.200Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798142708361\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-24T20:05:15.180Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798142708361\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-24T20:05:13.228Z",
       "type": "SYSTEM",
@@ -12131,26 +12151,6 @@
       "timestamp": "2026-12-21T21:13:32.715Z",
       "type": "SYSTEM",
       "message": "Triggering scheduled post workflow for category: \"Intimate Secrets\""
-    },
-    {
-      "timestamp": "2026-12-21T21:13:32.696Z",
-      "type": "RESEARCH",
-      "message": "Closed crawling browser session."
-    },
-    {
-      "timestamp": "2026-12-21T21:13:32.532Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-21T21:13:31.526Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating_advice..."
-    },
-    {
-      "timestamp": "2026-12-21T21:13:30.501Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/lonely..."
     }
   ]
 }
