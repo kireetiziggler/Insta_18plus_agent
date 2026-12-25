@@ -9523,7 +9523,7 @@
       ],
       "caption": "Late night texts that make it impossible to sleep. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-25T18:55:31.128Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-25T18:55:31.128Z",
       "renderedImages": [
         "/posts/post_1798224931128/slide_1.png"
@@ -9685,6 +9685,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-25T18:55:40.771Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798224931128/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-25T18:55:40.764Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-25T18:55:40.757Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798224931128\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-25T18:55:40.742Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798224931128\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-25T18:55:37.253Z",
       "type": "SYSTEM",
@@ -12164,26 +12184,6 @@
       "timestamp": "2026-12-22T10:40:47.523Z",
       "type": "SYSTEM",
       "message": "Generating 9:16 Reel background from Pollinations.ai (seed: 410142537): sensual real human couple embrace silhouette"
-    },
-    {
-      "timestamp": "2026-12-22T10:40:47.517Z",
-      "type": "SYSTEM",
-      "message": "Applying daily visual theme: \"silk_gold\" (Day of week: 2)"
-    },
-    {
-      "timestamp": "2026-12-22T10:40:47.512Z",
-      "type": "SYSTEM",
-      "message": "Creating Reels slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1797936037191\""
-    },
-    {
-      "timestamp": "2026-12-22T10:40:47.507Z",
-      "type": "SYSTEM",
-      "message": "Rendering Reels for post \"reel_1797936037191\"..."
-    },
-    {
-      "timestamp": "2026-12-22T10:40:47.495Z",
-      "type": "WARNING",
-      "message": "Gemini Reel generation failed: All Gemini models and retries failed. Last error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent: [404 Not Found] models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.. Falling back to offline Reel templates."
     }
   ]
 }
