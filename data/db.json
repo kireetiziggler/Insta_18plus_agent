@@ -9505,7 +9505,7 @@
       "audioScript": "\"The Gallery\"\n\nPressed against the canvas, his grip bruised my hips as he claimed me.",
       "caption": "When the crowd is just steps away but all you can hear is the heavy rhythm of his breath against your skin. Every stolen touch in the shadows feels like absolute nirvana. Tell us your deepest secret in the DMs. \n\n#intimacy #chemistry #tension #forbiddenlove #unspokendesires #secretadmirer #passionate #desire",
       "scheduledFor": "2026-12-25T10:59:17.033Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-25T10:59:17.033Z",
       "renderedImages": [
         "/posts/reel_1798196349253/slide.png"
@@ -9669,6 +9669,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-25T10:59:31.094Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1798196349253/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-25T10:59:31.090Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-25T10:59:31.086Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1798196349253\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-25T10:59:31.077Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1798196349253\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-25T10:59:28.122Z",
       "type": "SYSTEM",
@@ -12148,26 +12168,6 @@
       "timestamp": "2026-12-21T22:10:37.546Z",
       "type": "SYSTEM",
       "message": "Downloading from Pollinations: https://image.pollinations.ai/prompt/cozy%20dark%20bedroom%20night%20rain%20street%20lights%20window%20bedroom%20silhouette%2C%20DSLR%20photography%2C%20real%20human%20girl%20and%20boy%2C%20highly%20visible%2C%20cinematic%20lighting%2C%20dark%20atmosphere%2C%20moody%20shadows%2C%20low%20light%2C%20photorealistic%2C%208k%20resolution%2C%20premium%20aesthetics%2C%20intimate%2C%20real%20skin%20textures%2C%20detailed%20faces%2C%20no%20text%2C%20no%20watermark?width=1080&height=1080&nologo=true&seed=603198930&model=flux"
-    },
-    {
-      "timestamp": "2026-12-21T22:10:37.541Z",
-      "type": "SYSTEM",
-      "message": "Generating unique AI background image using Pollinations.ai. Prompt: \"cozy dark bedroom night rain street lights window bedroom silhouette\" (Seed: 603198930)"
-    },
-    {
-      "timestamp": "2026-12-21T22:10:37.535Z",
-      "type": "SYSTEM",
-      "message": "Applying daily visual theme: \"crimson_secrets\" (Day of week: 1)"
-    },
-    {
-      "timestamp": "2026-12-21T22:10:37.530Z",
-      "type": "SYSTEM",
-      "message": "Creating slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1797891037518\""
-    },
-    {
-      "timestamp": "2026-12-21T22:10:37.524Z",
-      "type": "SYSTEM",
-      "message": "Rendering slide graphics for post \"post_1797891037518\"..."
     }
   ]
 }
