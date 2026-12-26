@@ -9588,7 +9588,7 @@
       ],
       "caption": "The steam never really cleared when we locked the door. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-26T18:59:36.168Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-26T18:59:36.168Z",
       "renderedImages": [
         "/posts/post_1798311576168/slide_1.png"
@@ -9750,6 +9750,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-26T18:59:45.883Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798311576168/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-26T18:59:45.805Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-26T18:59:45.799Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798311576168\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-26T18:59:45.787Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798311576168\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-26T18:59:42.740Z",
       "type": "SYSTEM",
@@ -12229,26 +12249,6 @@
       "timestamp": "2026-12-23T19:13:40.855Z",
       "type": "RESEARCH",
       "message": "Scraping r/lonely..."
-    },
-    {
-      "timestamp": "2026-12-23T19:13:40.110Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/breakups..."
-    },
-    {
-      "timestamp": "2026-12-23T19:13:40.105Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Intimate Heartbreak & Healing\""
-    },
-    {
-      "timestamp": "2026-12-23T19:13:40.098Z",
-      "type": "RESEARCH",
-      "message": "Warning: No posts crawled for category \"Romantic Tension & Chemistry\""
-    },
-    {
-      "timestamp": "2026-12-23T19:13:38.822Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/socialskills..."
     }
   ]
 }
