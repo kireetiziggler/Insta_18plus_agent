@@ -9719,7 +9719,7 @@
       ],
       "caption": "The quiet thrill of nearly getting caught in the dark. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2026-12-29T20:17:39.369Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-29T20:17:39.369Z",
       "renderedImages": [
         "/posts/post_1798575459369/slide_1.png"
@@ -9881,6 +9881,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-29T20:18:00.235Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798575459369/slide_1.png"
+    },
+    {
+      "timestamp": "2026-12-29T20:18:00.231Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-29T20:18:00.226Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798575459369\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-29T20:18:00.216Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798575459369\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-29T20:17:57.058Z",
       "type": "SYSTEM",
@@ -12360,26 +12380,6 @@
       "timestamp": "2026-12-26T10:31:27.589Z",
       "type": "SYSTEM",
       "message": "Successfully loaded 9:16 Reel background image."
-    },
-    {
-      "timestamp": "2026-12-26T10:31:24.446Z",
-      "type": "SYSTEM",
-      "message": "Generating 9:16 Reel background from Pollinations.ai (seed: 226310146): sensual real human couple embrace silhouette"
-    },
-    {
-      "timestamp": "2026-12-26T10:31:24.442Z",
-      "type": "SYSTEM",
-      "message": "Applying daily visual theme: \"silk_gold\" (Day of week: 6)"
-    },
-    {
-      "timestamp": "2026-12-26T10:31:24.438Z",
-      "type": "SYSTEM",
-      "message": "Creating Reels slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1798281073230\""
-    },
-    {
-      "timestamp": "2026-12-26T10:31:24.434Z",
-      "type": "SYSTEM",
-      "message": "Rendering Reels for post \"reel_1798281073230\"..."
     }
   ]
 }
