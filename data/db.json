@@ -9701,7 +9701,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-29T11:31:09.885Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-29T11:31:09.886Z",
       "renderedImages": [
         "/posts/reel_1798543859400/slide.png"
@@ -9865,6 +9865,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-29T11:31:39.043Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1798543859400/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-29T11:31:39.036Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-29T11:31:39.029Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1798543859400\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-29T11:31:39.014Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1798543859400\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-29T11:31:35.583Z",
       "type": "SYSTEM",
@@ -12344,26 +12364,6 @@
       "timestamp": "2026-12-25T19:59:19.253Z",
       "type": "SYSTEM",
       "message": "Creating slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1798228759242\""
-    },
-    {
-      "timestamp": "2026-12-25T19:59:19.247Z",
-      "type": "SYSTEM",
-      "message": "Rendering slide graphics for post \"post_1798228759242\"..."
-    },
-    {
-      "timestamp": "2026-12-25T19:59:19.235Z",
-      "type": "WARNING",
-      "message": "Gemini content generation failed: All Gemini models and retries failed. Last error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent: [404 Not Found] models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.. Falling back to offline templates."
-    },
-    {
-      "timestamp": "2026-12-25T19:59:09.173Z",
-      "type": "GENERATOR",
-      "message": "Generating content for category: \"Intimate Secrets\"..."
-    },
-    {
-      "timestamp": "2026-12-25T19:59:09.168Z",
-      "type": "SYSTEM",
-      "message": "No unused trends found for \"Intimate Secrets\". Generating generic niche post."
     }
   ]
 }
