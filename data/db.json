@@ -9750,7 +9750,7 @@
       "audioScript": "Focus on your own chemistry, your desires, and your growth. Your worth is not defined by someone else's inability to see it. Reclaim your power.",
       "caption": "Reclaim your power. Build the chemistry that matters.\n\nSave this if you relate. ❦\n\n#attraction #selfworth #chemistry #growth",
       "scheduledFor": "2026-12-30T11:09:23.292Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2026-12-30T11:09:23.292Z",
       "renderedImages": [
         "/posts/reel_1798628953248/slide.png"
@@ -9914,6 +9914,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2026-12-30T11:09:43.358Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1798628953248/reel.mp4"
+    },
+    {
+      "timestamp": "2026-12-30T11:09:43.353Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2026-12-30T11:09:43.347Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1798628953248\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2026-12-30T11:09:43.334Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1798628953248\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2026-12-30T11:09:39.764Z",
       "type": "SYSTEM",
@@ -12393,26 +12413,6 @@
       "timestamp": "2026-12-26T18:59:41.560Z",
       "type": "SYSTEM",
       "message": "Successfully downloaded generated background image to /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1798311576168/background.png"
-    },
-    {
-      "timestamp": "2026-12-26T18:59:36.550Z",
-      "type": "SYSTEM",
-      "message": "Downloading from Pollinations: https://image.pollinations.ai/prompt/dark%20moody%20bedroom%20with%20soft%20candlelight%20and%20silk%20sheets%2C%20DSLR%20photography%2C%20real%20human%20girl%20and%20boy%2C%20highly%20visible%2C%20cinematic%20lighting%2C%20dark%20atmosphere%2C%20moody%20shadows%2C%20low%20light%2C%20photorealistic%2C%208k%20resolution%2C%20premium%20aesthetics%2C%20intimate%2C%20real%20skin%20textures%2C%20detailed%20faces%2C%20no%20text%2C%20no%20watermark?width=1080&height=1080&nologo=true&seed=965132584&model=flux"
-    },
-    {
-      "timestamp": "2026-12-26T18:59:36.431Z",
-      "type": "SYSTEM",
-      "message": "Generating unique AI background image using Pollinations.ai. Prompt: \"dark moody bedroom with soft candlelight and silk sheets\" (Seed: 965132584)"
-    },
-    {
-      "timestamp": "2026-12-26T18:59:36.310Z",
-      "type": "SYSTEM",
-      "message": "Applying daily visual theme: \"silk_gold\" (Day of week: 6)"
-    },
-    {
-      "timestamp": "2026-12-26T18:59:36.188Z",
-      "type": "SYSTEM",
-      "message": "Creating slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1798311576168\""
     }
   ]
 }
