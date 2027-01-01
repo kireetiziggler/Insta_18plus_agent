@@ -9866,7 +9866,7 @@
       ],
       "caption": "Late night texts that make it impossible to sleep. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2027-01-01T20:15:16.887Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2027-01-01T20:15:16.887Z",
       "renderedImages": [
         "/posts/post_1798834516887/slide_1.png"
@@ -10028,6 +10028,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2027-01-01T20:15:26.367Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798834516887/slide_1.png"
+    },
+    {
+      "timestamp": "2027-01-01T20:15:26.361Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2027-01-01T20:15:26.355Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798834516887\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2027-01-01T20:15:26.338Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798834516887\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2027-01-01T20:15:23.139Z",
       "type": "SYSTEM",
@@ -12507,26 +12527,6 @@
       "timestamp": "2026-12-29T11:31:29.192Z",
       "type": "SYSTEM",
       "message": "Preparing music audio: trimming to 15s with fade-in/fade-out..."
-    },
-    {
-      "timestamp": "2026-12-29T11:31:29.187Z",
-      "type": "SYSTEM",
-      "message": "Reel timeline: Slide=15s | Total=15s"
-    },
-    {
-      "timestamp": "2026-12-29T11:31:29.182Z",
-      "type": "SYSTEM",
-      "message": "Background music downloaded successfully to /home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/reel_1798543859400/music.mp3"
-    },
-    {
-      "timestamp": "2026-12-29T11:31:28.757Z",
-      "type": "SYSTEM",
-      "message": "Downloading background music track: https://upload.wikimedia.org/wikipedia/commons/6/69/Lo-fi_by_PetroVenus.mp3"
-    },
-    {
-      "timestamp": "2026-12-29T11:31:28.752Z",
-      "type": "SYSTEM",
-      "message": "Downloading sensual background music for post \"reel_1798543859400\"..."
     }
   ]
 }
