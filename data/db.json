@@ -9882,7 +9882,7 @@
       ],
       "caption": "Tracing memories in the dark when the distance hurts. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2027-01-01T21:25:21.584Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2027-01-01T21:25:21.584Z",
       "renderedImages": [
         "/posts/post_1798838721584/slide_1.png"
@@ -10044,6 +10044,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2027-01-01T21:25:31.266Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798838721584/slide_1.png"
+    },
+    {
+      "timestamp": "2027-01-01T21:25:31.260Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2027-01-01T21:25:31.254Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798838721584\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2027-01-01T21:25:31.238Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798838721584\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2027-01-01T21:25:28.524Z",
       "type": "SYSTEM",
@@ -12523,26 +12543,6 @@
       "timestamp": "2026-12-29T20:17:42.897Z",
       "type": "SYSTEM",
       "message": "Waiting 3s for image generation to complete (attempt 2/5)..."
-    },
-    {
-      "timestamp": "2026-12-29T20:17:39.676Z",
-      "type": "SYSTEM",
-      "message": "Waiting 3s for image generation to complete (attempt 1/5)..."
-    },
-    {
-      "timestamp": "2026-12-29T20:17:39.390Z",
-      "type": "SYSTEM",
-      "message": "Downloading from Pollinations: https://image.pollinations.ai/prompt/person%20holding%20glowing%20smartphone%20in%20dark%20bedroom%20sheets%2C%20DSLR%20photography%2C%20real%20human%20girl%20and%20boy%2C%20highly%20visible%2C%20cinematic%20lighting%2C%20dark%20atmosphere%2C%20moody%20shadows%2C%20low%20light%2C%20photorealistic%2C%208k%20resolution%2C%20premium%20aesthetics%2C%20intimate%2C%20real%20skin%20textures%2C%20detailed%20faces%2C%20no%20text%2C%20no%20watermark?width=1080&height=1080&nologo=true&seed=415216605&model=flux"
-    },
-    {
-      "timestamp": "2026-12-29T20:17:39.386Z",
-      "type": "SYSTEM",
-      "message": "Generating unique AI background image using Pollinations.ai. Prompt: \"person holding glowing smartphone in dark bedroom sheets\" (Seed: 415216605)"
-    },
-    {
-      "timestamp": "2026-12-29T20:17:39.382Z",
-      "type": "SYSTEM",
-      "message": "Applying daily visual theme: \"silk_gold\" (Day of week: 2)"
     }
   ]
 }
