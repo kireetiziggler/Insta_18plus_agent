@@ -9848,7 +9848,7 @@
       "audioScript": "\"The Poolside Shed\"\n\nHis wet fingers tracing my hips in the dark.",
       "caption": "When the summer rain forces you both under a tiny pool shed roof, the air turns instantly heavy with unspoken cravings. No words needed, just the friction of wet skin and breathless heat in the shadows. \n\nSave this if you know the thrill of a dangerous touch.\n\n#intimacy #chemistry #tension #forbiddenlove #unspokendesires #secretpassions #sensualvibes #nightcrravings",
       "scheduledFor": "2027-01-01T11:43:14.830Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2027-01-01T11:43:14.830Z",
       "renderedImages": [
         "/posts/reel_1798803793759/slide.png"
@@ -10012,6 +10012,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2027-01-01T11:43:45.567Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1798803793759/reel.mp4"
+    },
+    {
+      "timestamp": "2027-01-01T11:43:45.562Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2027-01-01T11:43:45.556Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1798803793759\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2027-01-01T11:43:45.540Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1798803793759\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2027-01-01T11:43:42.207Z",
       "type": "SYSTEM",
@@ -12491,26 +12511,6 @@
       "timestamp": "2026-12-29T11:30:47.139Z",
       "type": "RESEARCH",
       "message": "Warning: No posts crawled for category \"Desire & Physical Intimacy\""
-    },
-    {
-      "timestamp": "2026-12-29T11:30:46.117Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/seduction..."
-    },
-    {
-      "timestamp": "2026-12-29T11:30:45.094Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/sex..."
-    },
-    {
-      "timestamp": "2026-12-29T11:30:43.863Z",
-      "type": "RESEARCH",
-      "message": "Scraping r/dating..."
-    },
-    {
-      "timestamp": "2026-12-29T11:30:43.857Z",
-      "type": "RESEARCH",
-      "message": "Crawling subreddits for category: \"Desire & Physical Intimacy\""
     }
   ]
 }
