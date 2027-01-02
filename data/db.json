@@ -9915,7 +9915,7 @@
       ],
       "caption": "High altitude tension that leaves you breathless and aching for more #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2027-01-02T18:39:17.005Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2027-01-02T18:39:17.005Z",
       "renderedImages": [
         "/posts/post_1798915157005/slide_1.png"
@@ -10077,6 +10077,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2027-01-02T18:39:25.377Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798915157005/slide_1.png"
+    },
+    {
+      "timestamp": "2027-01-02T18:39:25.373Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2027-01-02T18:39:25.369Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798915157005\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2027-01-02T18:39:25.360Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798915157005\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2027-01-02T18:39:22.244Z",
       "type": "SYSTEM",
@@ -12556,26 +12576,6 @@
       "timestamp": "2026-12-30T11:09:30.080Z",
       "type": "SYSTEM",
       "message": "Downloading sensual background music for post \"reel_1798628953248\"..."
-    },
-    {
-      "timestamp": "2026-12-30T11:09:30.075Z",
-      "type": "SYSTEM",
-      "message": "Closed Puppeteer browser instance for Reel"
-    },
-    {
-      "timestamp": "2026-12-30T11:09:30.015Z",
-      "type": "SYSTEM",
-      "message": "Finished rendering Reel slide for post \"reel_1798628953248\""
-    },
-    {
-      "timestamp": "2026-12-30T11:09:29.050Z",
-      "type": "SYSTEM",
-      "message": "Rendering Reel slide graphic with background..."
-    },
-    {
-      "timestamp": "2026-12-30T11:09:28.263Z",
-      "type": "SYSTEM",
-      "message": "Launching Puppeteer browser instance for Reel..."
     }
   ]
 }
