@@ -9931,7 +9931,7 @@
       ],
       "caption": "A dangerous game of forbidden attraction. #intimacy #chemistry #tension #forbiddenlove #unspokendesires #explorepage #viral #desire #relationshiptension #fyp #relationshipgoals #midnightthoughts #confessions",
       "scheduledFor": "2027-01-02T19:33:51.987Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2027-01-02T19:33:51.987Z",
       "renderedImages": [
         "/posts/post_1798918431987/slide_1.png"
@@ -10093,6 +10093,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2027-01-02T19:34:01.357Z",
+      "type": "PUBLISHER",
+      "message": "Slide 1/1 uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/post_1798918431987/slide_1.png"
+    },
+    {
+      "timestamp": "2027-01-02T19:34:01.353Z",
+      "type": "PUBLISHER",
+      "message": "Uploading slide 1/1 to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2027-01-02T19:34:01.344Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"post_1798918431987\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2027-01-02T19:34:01.334Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"post_1798918431987\" (Type: carousel, Simulation: false)"
+    },
     {
       "timestamp": "2027-01-02T19:33:58.103Z",
       "type": "SYSTEM",
@@ -12572,26 +12592,6 @@
       "timestamp": "2026-12-30T19:49:37.095Z",
       "type": "SYSTEM",
       "message": "Applying daily visual theme: \"shadowy_passion\" (Day of week: 3)"
-    },
-    {
-      "timestamp": "2026-12-30T19:49:37.085Z",
-      "type": "SYSTEM",
-      "message": "Creating slide directory: \"/home/runner/work/Insta_18plus_agent/Insta_18plus_agent/data/posts/post_1798660177034\""
-    },
-    {
-      "timestamp": "2026-12-30T19:49:37.079Z",
-      "type": "SYSTEM",
-      "message": "Rendering slide graphics for post \"post_1798660177034\"..."
-    },
-    {
-      "timestamp": "2026-12-30T19:49:37.025Z",
-      "type": "WARNING",
-      "message": "Gemini content generation failed: All Gemini models and retries failed. Last error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent: [404 Not Found] models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.. Falling back to offline templates."
-    },
-    {
-      "timestamp": "2026-12-30T19:49:26.935Z",
-      "type": "GENERATOR",
-      "message": "Generating content for category: \"Intimate Secrets\"..."
     }
   ]
 }
