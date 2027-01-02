@@ -9897,7 +9897,7 @@
       "audioScript": "\"The Mirror\"\n\nHe pinned me against the glass, making me watch us s*xually collide until I shattered.",
       "caption": "The reflection showed every single shiver as his hands claimed every inch of my skin in the dark. Pure electricity that left us breathless and craving more before dawn.\n\nSave this for your late-night thoughts.\n\n#intimacy #chemistry #tension #forbiddenlove #unspokendesires #desire #passion #secretromance #afterhours",
       "scheduledFor": "2027-01-02T10:44:41.923Z",
-      "status": "scheduled",
+      "status": "failed",
       "createdAt": "2027-01-02T10:44:41.923Z",
       "renderedImages": [
         "/posts/reel_1798886679457/slide.png"
@@ -10061,6 +10061,26 @@
     }
   ],
   "logs": [
+    {
+      "timestamp": "2027-01-02T10:45:01.062Z",
+      "type": "PUBLISHER",
+      "message": "Reel video uploaded: https://raw.githubusercontent.com/kireetiziggler/Insta_18plus_agent/main/data/posts/reel_1798886679457/reel.mp4"
+    },
+    {
+      "timestamp": "2027-01-02T10:45:01.056Z",
+      "type": "PUBLISHER",
+      "message": "Uploading Reel video to temporary public hosting for Buffer..."
+    },
+    {
+      "timestamp": "2027-01-02T10:45:01.031Z",
+      "type": "PUBLISHER",
+      "message": "Publishing post ID \"reel_1798886679457\" via Buffer API (Channel: 6a2e594b38b5579345939725)..."
+    },
+    {
+      "timestamp": "2027-01-02T10:45:01.015Z",
+      "type": "PUBLISHER",
+      "message": "Triggering publication flow for post ID \"reel_1798886679457\" (Type: reel, Simulation: false)"
+    },
     {
       "timestamp": "2027-01-02T10:44:57.190Z",
       "type": "SYSTEM",
@@ -12540,26 +12560,6 @@
       "timestamp": "2026-12-29T21:25:56.575Z",
       "type": "PUBLISHER",
       "message": "Triggering publication flow for post ID \"post_1798579546456\" (Type: carousel, Simulation: false)"
-    },
-    {
-      "timestamp": "2026-12-29T21:25:53.262Z",
-      "type": "SYSTEM",
-      "message": "Closed Puppeteer browser instance"
-    },
-    {
-      "timestamp": "2026-12-29T21:25:53.198Z",
-      "type": "SYSTEM",
-      "message": "Finished rendering 1 slides for post \"post_1798579546456\""
-    },
-    {
-      "timestamp": "2026-12-29T21:25:52.271Z",
-      "type": "SYSTEM",
-      "message": "Rendering slide 1/1..."
-    },
-    {
-      "timestamp": "2026-12-29T21:25:51.956Z",
-      "type": "SYSTEM",
-      "message": "Launching Puppeteer browser instance..."
     }
   ]
 }
